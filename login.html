@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage The Expense</title>
+    <!-- 1. Fixed rel and path -->
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+    <div class="login-container">
+        <h4>LogIn</h4>
+        <!-- 2. Form starts -->
+        <form id="loginForm" >
+            <div class="LogIn-details">
+                <label for="username"> USERNAME - </label>
+                <input type="text" id="username" name="username" placeholder="Enter username">
+                <!-- 3. Fixed typo and added ID -->
+                <div id="userError" class="error"></div>
+            </div>
+
+            <div class="LogIn-details">
+                <label for="password">PASSWORD - </label>
+                <input type="password" id="password" name="password" placeholder="Enter password">
+                <div id="passError" class="error"></div>
+            </div>
+
+            <button type="submit" value="Login">
+                Login
+            </button>
+            <pre>
+
+
+
+    </pre>
+            <div class="container_1">
+
+                <span class="psw"><a href="#">Forgot password?</a></span>
+            </div>
+
+        </form> <!-- 4. Form ends inside container -->
+
+    </div>
+
+
+    <!-- 5. Fixed src attribute -->
+    <script src="login.js">
+     document.getElementById("loginForm").addEventListener("submit", handleLogin);
+    </script>
+</body>
+
+</html>
